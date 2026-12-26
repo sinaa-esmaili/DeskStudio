@@ -1,0 +1,16 @@
+{
+  "name": "Desk Studio v2",
+  "short_name": "Desk Studio",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/assets/icons/lucide/layout-grid.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

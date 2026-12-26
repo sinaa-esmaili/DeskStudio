@@ -1,0 +1,34 @@
+# Python & virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Tool caches & test artifacts
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+previews/
+
+# Runtime user data (preserve empty folder with .gitkeep)
+data/*
+!data/.gitkeep
+
+# Logs & local environment
+*.log
+.env
+.env.*
+
+# OS & editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/

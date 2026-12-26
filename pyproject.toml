@@ -1,0 +1,12 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+norecursedirs = ["_legacy_v1", ".venv", ".git", "data", "static", "previews"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+exclude = ["_legacy_v1", ".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = ["E501"]

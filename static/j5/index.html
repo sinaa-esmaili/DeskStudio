@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="/j5/manifest.json">
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/lucide/layout-grid.svg">
+  <title>Desk Studio</title>
+  <link rel="stylesheet" href="/j5/themes.css">
+  <link rel="stylesheet" href="/j5/j5.css">
+</head>
+<body class="theme-braun_amber accent-amber">
+  <video id="nosleep-video" class="nosleep-video" muted loop playsinline preload="none" aria-hidden="true"></video>
+  <div id="burnin-vignette" class="burnin-vignette orient-landscape-home-right" aria-hidden="true"></div>
+  <div id="dim-overlay" class="dim-overlay" aria-hidden="true"></div>
+  <div id="alert-flash" class="alert-flash" aria-hidden="true"></div>
+
+  <div id="app-shell" class="app-shell" data-testid="app-shell">
+    <div id="ws-pill" class="ws-pill hidden" role="status" data-testid="ws-pill">
+      <span class="ws-dot"></span>
+      <span id="ws-pill-text">در حال اتصال مجدد...</span>
+    </div>
+
+    <div id="alert-banner" class="alert-banner hidden" role="alert" data-testid="alert-banner">
+      <span class="state-dot" id="alert-banner-dot"></span>
+      <span id="alert-banner-msg" class="alert-banner-msg"></span>
+      <button type="button" class="btn btn-sm btn-ok hidden" id="alert-banner-enter">تأیید Enter</button>
+      <button type="button" class="btn btn-sm" id="alert-banner-close" aria-label="بستن">×</button>
+    </div>
+
+    <div id="autoswitch-osd" class="autoswitch-osd hidden en-micro" role="status"></div>
+
+    <div id="edge-scrubber" class="edge-scrubber" data-no-swipe="1" data-testid="edge-scrubber" aria-hidden="true"></div>
+    <div id="edge-osd" class="edge-osd hidden" data-no-swipe="1" dir="ltr" data-testid="edge-osd">
+      <button type="button" class="edge-osd-btn en-micro" id="edge-layer-btn">VOL</button>
+      <div class="edge-osd-track"><i id="edge-osd-fill"></i></div>
+      <span class="edge-osd-val mono num-slot" id="edge-osd-val">50%</span>
+      <button type="button" class="edge-osd-btn en-micro" id="edge-mute-btn">MUTE</button>
+    </div>
+
+    <main id="view-stage" class="view-stage" data-testid="view-stage">
+      <section id="view-ambient" class="view active" data-view="ambient"></section>
+      <section id="view-visualizer" class="view" data-view="visualizer"></section>
+      <section id="view-music" class="view" data-view="music"></section>
+      <section id="view-deck" class="view" data-view="deck"></section>
+      <section id="view-monitor" class="view" data-view="monitor"></section>
+      <section id="view-tools" class="view" data-view="tools"></section>
+      <section id="view-night" class="view" data-view="night"></section>
+      <section id="view-settings" class="view" data-view="settings"></section>
+      <div id="miniplayer-strip" class="miniplayer-strip hidden" data-no-swipe="1" data-testid="miniplayer-strip" dir="ltr">
+        <div class="mini-prog"><i id="mini-prog-i"></i></div>
+        <div class="mini-bars" id="mini-bars"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="mini-title" id="mini-title">Now Playing</div>
+        <button type="button" class="mini-btn en-micro" id="mini-viz-btn">VIZ</button>
+        <button type="button" class="mini-play-btn" id="mini-play-btn" aria-label="Play or pause"></button>
+      </div>
+    </main>
+
+    <nav id="nav-rail" class="nav-rail" aria-label="ناوبری" data-testid="nav-rail">
+      <div id="nav-items" class="nav-items"></div>
+      <button type="button" class="nav-pin-btn en-micro" id="nav-pin-btn" data-testid="nav-pin" aria-label="قفل تب یا ورود به حالت شب">
+        <span class="ds-icon" id="nav-pin-ic"></span>
+        <span class="nav-lbl">PIN</span>
+      </button>
+    </nav>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" data-testid="toast"></div>
+
+  <script src="/shared/ws_client.js"></script>
+  <script src="/shared/icons.js"></script>
+  <script src="/shared/jalali.js"></script>
+  <script src="/j5/sound_fx.js"></script>
+  <script src="/j5/visualizer_engine.js"></script>
+  <script src="/j5/visualizer_modes_a.js"></script>
+  <script src="/j5/visualizer_modes_b.js"></script>
+  <script src="/j5/widgets_registry.js"></script>
+  <script src="/j5/views/composed_view.js"></script>
+  <script src="/j5/views/ambient_view.js"></script>
+  <script src="/j5/views/visualizer_view.js"></script>
+  <script src="/j5/views/music_view.js"></script>
+  <script src="/j5/views/deck_view.js"></script>
+  <script src="/j5/views/monitor_view.js"></script>
+  <script src="/j5/views/tools_view.js"></script>
+  <script src="/j5/views/night_view.js"></script>
+  <script src="/j5/views/settings_view.js"></script>
+  <script src="/j5/main.js"></script>
+</body>
+</html>

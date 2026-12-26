@@ -1,0 +1,347 @@
+/* Desk Studio v2 — Local offline fonts + 10 WCAG 2.1 OLED hardware theme skins (Zero CDN) */
+
+/* --- Curated Persian UI Fonts --- */
+@font-face {
+  font-family: "Vazir";
+  src: url("/assets/fonts/Vazir-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazir";
+  src: url("/assets/fonts/Vazir.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazir";
+  src: url("/assets/fonts/Vazir-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazir";
+  src: url("/assets/fonts/Vazir-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* --- 8 SIL OFL English Display / Telemetry / Mono Fonts --- */
+@font-face {
+  font-family: "BarlowCondensed";
+  src: url("/assets/fonts/BarlowCondensed-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "BarlowCondensed";
+  src: url("/assets/fonts/BarlowCondensed-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/assets/fonts/Inter-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/assets/fonts/Inter-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IntelOneMono";
+  src: url("/assets/fonts/IntelOneMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IntelOneMono";
+  src: url("/assets/fonts/IntelOneMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CascadiaMono";
+  src: url("/assets/fonts/CascadiaMono.ttf") format("truetype");
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Orbitron";
+  src: url("/assets/fonts/Orbitron-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TitilliumWeb";
+  src: url("/assets/fonts/TitilliumWeb-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Oswald";
+  src: url("/assets/fonts/Oswald-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "RussoOne";
+  src: url("/assets/fonts/RussoOne-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+/* --- Base Tokens (Braun Amber default, Pure #000000 AMOLED) --- */
+:root {
+  --bg-oled: #000000;
+  --surface-1: #0b0b0d;
+  --surface-2: #141418;
+  --surface-3: #1e1e24;
+  --border: #2a2a32;
+  --border-strong: #3a3a46;
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --ok: #22c55e;
+  --warn: #f59e0b;
+  --danger: #ef4444;
+  --led-red: #d71921;
+  --accent: #f5a623;
+  --accent-rgb: 245, 166, 35;
+  --accent-dim: rgba(245, 166, 35, 0.16);
+  --accent-ink: #0a0a0a;
+  --chrome-rule: transparent;
+  --chrome-bg: none;
+  --font-ui: "Vazir", "Tahoma", sans-serif;
+  --font-mono: "CascadiaMono", monospace;
+  --font-display-en: "BarlowCondensed", "Inter", sans-serif;
+  --font-display: "Orbitron", "BarlowCondensed", "Vazir", sans-serif;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  /* Hardware instrument motion physics */
+  --ease-snap: cubic-bezier(0.2, 0, 0, 1);
+  --ease-exit: cubic-bezier(0.3, 0, 1, 1);
+  --dur-press: 70ms;
+  --dur-state: 160ms;
+  --dur-panel: 220ms;
+  --dur-shake: 320ms;
+  --flow: 1;
+}
+
+[dir="rtl"] {
+  --flow: -1;
+}
+
+.fa,
+[lang="fa"] {
+  letter-spacing: 0;
+}
+
+.en-micro {
+  font-family: var(--font-display-en);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.num-slot {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Legacy Wave 1 default accent (placed BEFORE theme skins so skins win) */
+body.accent-amber {
+  --accent: #f5a623;
+  --accent-rgb: 245, 166, 35;
+  --accent-dim: rgba(245, 166, 35, 0.16);
+  --accent-ink: #0a0a0a;
+}
+
+/* --- 10 Hardware Theme Skins (WCAG 2.1 AA/AAA Verified) --- */
+body.theme-braun_amber {
+  --surface-1: #0b0b0d;
+  --surface-2: #141418;
+  --border: #2a2a32;
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --accent: #f5a623;
+  --accent-rgb: 245, 166, 35;
+  --accent-dim: rgba(245, 166, 35, 0.16);
+  --accent-ink: #0a0a0a;
+  --radius-md: 8px;
+  --chrome-rule: transparent;
+  --font-display-en: "Inter", "BarlowCondensed", sans-serif;
+}
+
+body.theme-nothing_dot {
+  --surface-1: #09090b;
+  --surface-2: #121215;
+  --border: #26262c;
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --accent: #ef3b42;
+  --accent-rgb: 239, 59, 66;
+  --accent-dim: rgba(239, 59, 66, 0.18);
+  --accent-ink: #09090b;
+  --radius-md: 16px;
+  --chrome-rule: #d71921;
+  --chrome-bg: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  --font-display-en: "IntelOneMono", "CascadiaMono", monospace;
+}
+
+body.theme-porsche_cockpit {
+  --surface-1: #0a0b0e;
+  --surface-2: #13151b;
+  --border: #272b36;
+  --text-primary: #f8fafc;
+  --text-secondary: #9ca3af;
+  --accent: #facc15;
+  --accent-rgb: 250, 204, 21;
+  --accent-dim: rgba(250, 204, 21, 0.16);
+  --accent-ink: #0a0a0a;
+  --radius-md: 4px;
+  --chrome-rule: #facc15;
+  --font-display-en: "BarlowCondensed", sans-serif;
+}
+
+body.theme-phosphor_lab {
+  --surface-1: #050b07;
+  --surface-2: #0a150e;
+  --border: #183824;
+  --text-primary: #ecfdf5;
+  --text-secondary: #86efac;
+  --accent: #4ade80;
+  --accent-rgb: 74, 222, 128;
+  --accent-dim: rgba(74, 222, 128, 0.16);
+  --accent-ink: #052e16;
+  --radius-md: 3px;
+  --chrome-rule: #4ade80;
+  --font-display-en: "IntelOneMono", "CascadiaMono", monospace;
+}
+
+body.theme-arctic_optitron {
+  --surface-1: #060a10;
+  --surface-2: #0d1520;
+  --border: #1e3148;
+  --text-primary: #f0f9ff;
+  --text-secondary: #94a3b8;
+  --accent: #38bdf8;
+  --accent-rgb: 56, 189, 248;
+  --accent-dim: rgba(56, 189, 248, 0.16);
+  --accent-ink: #082f49;
+  --radius-md: 6px;
+  --chrome-rule: #38bdf8;
+  --font-display-en: "Orbitron", "BarlowCondensed", sans-serif;
+}
+
+body.theme-stealth_mono {
+  --surface-1: #09090a;
+  --surface-2: #131315;
+  --border: #27272b;
+  --text-primary: #fafafa;
+  --text-secondary: #a1a1aa;
+  --accent: #e4e4e7;
+  --accent-rgb: 228, 228, 231;
+  --accent-dim: rgba(228, 228, 231, 0.14);
+  --accent-ink: #09090b;
+  --radius-md: 6px;
+  --chrome-rule: transparent;
+  --font-display-en: "BarlowCondensed", "Inter", sans-serif;
+}
+
+body.theme-midnight_crimson {
+  --surface-1: #0b0607;
+  --surface-2: #160b0d;
+  --border: #38181d;
+  --text-primary: #fef2f2;
+  --text-secondary: #fca5a5;
+  --accent: #f87171;
+  --accent-rgb: 239, 68, 68;
+  --accent-dim: rgba(239, 68, 68, 0.18);
+  --accent-ink: #0b0607;
+  --radius-md: 6px;
+  --chrome-rule: #dc2626;
+  --font-display-en: "BarlowCondensed", sans-serif;
+}
+
+body.theme-te_field {
+  --surface-1: #0c0c0e;
+  --surface-2: #18181c;
+  --border: #303038;
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --accent: #ff6b35;
+  --accent-rgb: 255, 107, 53;
+  --accent-dim: rgba(255, 107, 53, 0.18);
+  --accent-ink: #0a0a0a;
+  --radius-md: 4px;
+  --chrome-rule: #ff6b35;
+  --font-display-en: "Inter", sans-serif;
+}
+
+body.theme-hi_fi_gold {
+  --surface-1: #0b0a07;
+  --surface-2: #16140e;
+  --border: #332c1d;
+  --text-primary: #faf8f0;
+  --text-secondary: #b8af9b;
+  --accent: #d4af37;
+  --accent-rgb: 212, 175, 55;
+  --accent-dim: rgba(212, 175, 55, 0.16);
+  --accent-ink: #0a0a0a;
+  --radius-md: 8px;
+  --chrome-rule: #d4af37;
+  --font-display-en: "TitilliumWeb", "Inter", sans-serif;
+}
+
+body.theme-vfd_cyan {
+  --surface-1: #040b0b;
+  --surface-2: #081515;
+  --border: #163333;
+  --text-primary: #ecfeff;
+  --text-secondary: #99f6e4;
+  --accent: #2dd4bf;
+  --accent-rgb: 45, 212, 191;
+  --accent-dim: rgba(45, 212, 191, 0.16);
+  --accent-ink: #042f2e;
+  --radius-md: 3px;
+  --chrome-rule: #2dd4bf;
+  --font-display-en: "CascadiaMono", "IntelOneMono", monospace;
+}
+
+/* --- Legacy Wave 1 Accent Class Compatibility (scoped to default braun_amber) --- */
+body.theme-braun_amber.accent-nothing_red {
+  --accent: #ef3b42;
+  --accent-rgb: 239, 59, 66;
+  --accent-dim: rgba(239, 59, 66, 0.18);
+  --accent-ink: #09090b;
+}
+body.theme-braun_amber.accent-phosphor {
+  --accent: #4ade80;
+  --accent-rgb: 74, 222, 128;
+  --accent-dim: rgba(74, 222, 128, 0.16);
+  --accent-ink: #052e16;
+}
+body.theme-braun_amber.accent-optitron {
+  --accent: #38bdf8;
+  --accent-rgb: 56, 189, 248;
+  --accent-dim: rgba(56, 189, 248, 0.16);
+  --accent-ink: #082f49;
+}
+body.theme-braun_amber.accent-crimson_night {
+  --accent: #f87171;
+  --accent-rgb: 239, 68, 68;
+  --accent-dim: rgba(239, 68, 68, 0.18);
+  --accent-ink: #0b0607;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-press: 40ms;
+    --dur-state: 80ms;
+    --dur-panel: 100ms;
+    --dur-shake: 80ms;
+  }
+}

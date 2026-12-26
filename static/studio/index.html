@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/lucide/layout-grid.svg">
+  <title>Desk Studio v2 — استودیوی شخصی‌سازی</title>
+  <link rel="stylesheet" href="/j5/themes.css">
+  <link rel="stylesheet" href="/studio-static/studio.css">
+</head>
+<body class="studio-body theme-braun_amber accent-amber">
+  <div id="st-live-announcer" class="sr-only" role="status" aria-live="polite"></div>
+
+  <header class="studio-header">
+    <div class="brand">
+      <span class="ds-icon" data-st-icon="lucide:layout-grid"></span>
+      <bdi dir="ltr">Desk Studio v2</bdi>
+      <span class="brand-sub">استودیوی شخصی‌سازی <bdi dir="ltr">Galaxy J5</bdi></span>
+    </div>
+    <div class="header-actions">
+      <span class="pill" id="st-ws-pill"><span class="state-dot" id="st-ws-dot"></span><span id="st-ws-txt">متصل</span></span>
+      <a class="btn btn-sm" href="/" target="_blank" rel="noopener">باز کردن <bdi dir="ltr">J5</bdi></a>
+    </div>
+  </header>
+
+  <main class="studio-layout">
+    <section class="studio-editor">
+      <nav class="studio-tabs" role="tablist" aria-label="بخش‌های استودیو" data-testid="studio-tabs">
+        <button type="button" class="studio-tab active" role="tab" id="tab-deck" aria-selected="true" aria-controls="panel-deck" tabindex="0" data-tab="deck" data-testid="tab-deck">دک و دکمه‌ها</button>
+        <button type="button" class="studio-tab" role="tab" id="tab-workspace" aria-selected="false" aria-controls="panel-workspace" tabindex="-1" data-tab="workspace" data-testid="tab-workspace">تب‌ها و چیدمان</button>
+        <button type="button" class="studio-tab" role="tab" id="tab-ambient" aria-selected="false" aria-controls="panel-ambient" tabindex="-1" data-tab="ambient" data-testid="tab-ambient">والپیپر و ویجت‌ها</button>
+        <button type="button" class="studio-tab" role="tab" id="tab-appearance" aria-selected="false" aria-controls="panel-appearance" tabindex="-1" data-tab="appearance" data-testid="tab-appearance">ظاهر و فونت</button>
+        <button type="button" class="studio-tab" role="tab" id="tab-system" aria-selected="false" aria-controls="panel-system" tabindex="-1" data-tab="system" data-testid="tab-system">سیستم و ابزارها</button>
+      </nav>
+      <div class="studio-panel-host">
+        <div id="panel-deck" class="panel active" role="tabpanel" aria-labelledby="tab-deck" data-testid="panel-deck"></div>
+        <div id="panel-workspace" class="panel" role="tabpanel" aria-labelledby="tab-workspace" data-testid="panel-workspace"></div>
+        <div id="panel-ambient" class="panel" role="tabpanel" aria-labelledby="tab-ambient" data-testid="panel-ambient"></div>
+        <div id="panel-appearance" class="panel" role="tabpanel" aria-labelledby="tab-appearance" data-testid="panel-appearance"></div>
+        <div id="panel-system" class="panel" role="tabpanel" aria-labelledby="tab-system" data-testid="panel-system"></div>
+      </div>
+    </section>
+
+    <aside class="studio-preview">
+      <div class="preview-toolbar">
+        <div class="row">
+          <button type="button" class="btn btn-sm active" id="pv-land" data-testid="pv-land">افقی <bdi dir="ltr">640×360</bdi></button>
+          <button type="button" class="btn btn-sm" id="pv-port" data-testid="pv-port">عمودی <bdi dir="ltr">360×640</bdi></button>
+        </div>
+        <div class="row">
+          <button type="button" class="btn btn-sm" id="pv-audio-demo" data-testid="pv-audio-demo">Audio Demo</button>
+          <button type="button" class="btn btn-sm" id="pv-xray" data-testid="pv-xray">Burn-In X-Ray</button>
+        </div>
+      </div>
+      <div class="preview-modes" id="preview-modes" data-testid="preview-modes"></div>
+      <div class="phone-stage" dir="ltr">
+        <div id="phone-scale-box" class="phone-scale-box landscape" data-testid="phone-scale-box">
+          <div id="phone-frame" class="phone-frame landscape" data-testid="phone-frame">
+            <iframe id="j5-iframe" src="/" title="Galaxy J5 Live Preview"></iframe>
+            <div id="xray-overlay" class="xray-overlay hidden"></div>
+          </div>
+        </div>
+      </div>
+      <div class="preview-caption">همگام‌سازی زنده از طریق <bdi dir="ltr">WebSocket</bdi> با گوشی <bdi dir="ltr">Galaxy J5</bdi> · میانبرها: <bdi dir="ltr">1–5 · Ctrl+S · Esc</bdi></div>
+    </aside>
+  </main>
+
+  <div id="st-toast" class="st-toast hidden" role="status" data-testid="st-toast"></div>
+
+  <script src="/shared/ws_client.js"></script>
+  <script src="/shared/icons.js"></script>
+  <script src="/studio-static/panels/deck_editor.js"></script>
+  <script src="/studio-static/panels/workspace_editor.js"></script>
+  <script src="/studio-static/panels/ambient_editor.js"></script>
+  <script src="/studio-static/panels/appearance_panel.js"></script>
+  <script src="/studio-static/panels/system_panel.js"></script>
+  <script src="/studio-static/studio.js"></script>
+</body>
+</html>

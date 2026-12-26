@@ -1,0 +1,730 @@
+[
+  {
+    "id": "lucide:code",
+    "name": "code",
+    "label_fa": "کد",
+    "category": "dev",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/code.svg"
+  },
+  {
+    "id": "lucide:corner-down-left",
+    "name": "corner-down-left",
+    "label_fa": "اینتر / تایید",
+    "category": "dev",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/corner-down-left.svg"
+  },
+  {
+    "id": "lucide:keyboard",
+    "name": "keyboard",
+    "label_fa": "کیبورد / میانبر",
+    "category": "dev",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/keyboard.svg"
+  },
+  {
+    "id": "lucide:layers",
+    "name": "layers",
+    "label_fa": "لایه‌ها / پروفایل",
+    "category": "dev",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/layers.svg"
+  },
+  {
+    "id": "lucide:package",
+    "name": "package",
+    "label_fa": "بسته مهارت",
+    "category": "dev",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/package.svg"
+  },
+  {
+    "id": "lucide:server",
+    "name": "server",
+    "label_fa": "سرور / نود",
+    "category": "dev",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/server.svg"
+  },
+  {
+    "id": "lucide:terminal",
+    "name": "terminal",
+    "label_fa": "ترمینال",
+    "category": "dev",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/terminal.svg"
+  },
+  {
+    "id": "lucide:zap",
+    "name": "zap",
+    "label_fa": "ماکرو / سریع",
+    "category": "dev",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/zap.svg"
+  },
+  {
+    "id": "lucide:headphones",
+    "name": "headphones",
+    "label_fa": "هدفون",
+    "category": "media",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/headphones.svg"
+  },
+  {
+    "id": "lucide:mic",
+    "name": "mic",
+    "label_fa": "میکروفون",
+    "category": "media",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/mic.svg"
+  },
+  {
+    "id": "lucide:mic-off",
+    "name": "mic-off",
+    "label_fa": "قطع میکروفون",
+    "category": "media",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/mic-off.svg"
+  },
+  {
+    "id": "lucide:music",
+    "name": "music",
+    "label_fa": "موسیقی",
+    "category": "media",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/music.svg"
+  },
+  {
+    "id": "lucide:pause",
+    "name": "pause",
+    "label_fa": "مکث",
+    "category": "media",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/pause.svg"
+  },
+  {
+    "id": "lucide:play",
+    "name": "play",
+    "label_fa": "پخش",
+    "category": "media",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/play.svg"
+  },
+  {
+    "id": "lucide:radio",
+    "name": "radio",
+    "label_fa": "پخش زنده",
+    "category": "media",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/radio.svg"
+  },
+  {
+    "id": "lucide:skip-back",
+    "name": "skip-back",
+    "label_fa": "قبلی",
+    "category": "media",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/skip-back.svg"
+  },
+  {
+    "id": "lucide:skip-forward",
+    "name": "skip-forward",
+    "label_fa": "بعدی",
+    "category": "media",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/skip-forward.svg"
+  },
+  {
+    "id": "lucide:volume-2",
+    "name": "volume-2",
+    "label_fa": "صدا",
+    "category": "media",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/volume-2.svg"
+  },
+  {
+    "id": "lucide:volume-x",
+    "name": "volume-x",
+    "label_fa": "بی‌صدا",
+    "category": "media",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/volume-x.svg"
+  },
+  {
+    "id": "lucide:globe",
+    "name": "globe",
+    "label_fa": "اینترنت",
+    "category": "network",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/globe.svg"
+  },
+  {
+    "id": "lucide:shield",
+    "name": "shield",
+    "label_fa": "فیلترشکن / امنیت",
+    "category": "network",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/shield.svg"
+  },
+  {
+    "id": "lucide:wifi",
+    "name": "wifi",
+    "label_fa": "وای‌فای",
+    "category": "network",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/wifi.svg"
+  },
+  {
+    "id": "lucide:activity",
+    "name": "activity",
+    "label_fa": "مانیتورینگ",
+    "category": "system",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/activity.svg"
+  },
+  {
+    "id": "lucide:camera",
+    "name": "camera",
+    "label_fa": "اسکرین‌شات",
+    "category": "system",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/camera.svg"
+  },
+  {
+    "id": "lucide:cpu",
+    "name": "cpu",
+    "label_fa": "پردازنده",
+    "category": "system",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/cpu.svg"
+  },
+  {
+    "id": "lucide:folder",
+    "name": "folder",
+    "label_fa": "پوشه",
+    "category": "system",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/folder.svg"
+  },
+  {
+    "id": "lucide:hard-drive",
+    "name": "hard-drive",
+    "label_fa": "دیسک",
+    "category": "system",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/hard-drive.svg"
+  },
+  {
+    "id": "lucide:lock",
+    "name": "lock",
+    "label_fa": "قفل سیستم",
+    "category": "system",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/lock.svg"
+  },
+  {
+    "id": "lucide:memory-stick",
+    "name": "memory-stick",
+    "label_fa": "رم",
+    "category": "system",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/memory-stick.svg"
+  },
+  {
+    "id": "lucide:monitor",
+    "name": "monitor",
+    "label_fa": "نمایشگر",
+    "category": "system",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/monitor.svg"
+  },
+  {
+    "id": "lucide:monitor-off",
+    "name": "monitor-off",
+    "label_fa": "خاموش کردن نمایشگر",
+    "category": "system",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/monitor-off.svg"
+  },
+  {
+    "id": "lucide:power",
+    "name": "power",
+    "label_fa": "خاموش / پاور",
+    "category": "system",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/power.svg"
+  },
+  {
+    "id": "lucide:trash-2",
+    "name": "trash-2",
+    "label_fa": "سطل زباله",
+    "category": "system",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/trash-2.svg"
+  },
+  {
+    "id": "lucide:clipboard",
+    "name": "clipboard",
+    "label_fa": "کلیپ‌بورد",
+    "category": "tools",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/clipboard.svg"
+  },
+  {
+    "id": "lucide:clock",
+    "name": "clock",
+    "label_fa": "ساعت",
+    "category": "tools",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/clock.svg"
+  },
+  {
+    "id": "lucide:copy",
+    "name": "copy",
+    "label_fa": "کپی",
+    "category": "tools",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/copy.svg"
+  },
+  {
+    "id": "lucide:download",
+    "name": "download",
+    "label_fa": "دانلود",
+    "category": "tools",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/download.svg"
+  },
+  {
+    "id": "lucide:flame",
+    "name": "flame",
+    "label_fa": "پراداکتیو / فوکوس",
+    "category": "tools",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/flame.svg"
+  },
+  {
+    "id": "lucide:send",
+    "name": "send",
+    "label_fa": "ارسال",
+    "category": "tools",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/send.svg"
+  },
+  {
+    "id": "lucide:sticky-note",
+    "name": "sticky-note",
+    "label_fa": "یادداشت",
+    "category": "tools",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/sticky-note.svg"
+  },
+  {
+    "id": "lucide:timer",
+    "name": "timer",
+    "label_fa": "تایمر",
+    "category": "tools",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/timer.svg"
+  },
+  {
+    "id": "lucide:upload",
+    "name": "upload",
+    "label_fa": "آپلود",
+    "category": "tools",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/upload.svg"
+  },
+  {
+    "id": "lucide:arrow-down",
+    "name": "arrow-down",
+    "label_fa": "پایین",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/arrow-down.svg"
+  },
+  {
+    "id": "lucide:arrow-up",
+    "name": "arrow-up",
+    "label_fa": "بالا",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/arrow-up.svg"
+  },
+  {
+    "id": "lucide:bell",
+    "name": "bell",
+    "label_fa": "اعلان",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/bell.svg"
+  },
+  {
+    "id": "lucide:check",
+    "name": "check",
+    "label_fa": "تایید",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/check.svg"
+  },
+  {
+    "id": "lucide:chevron-left",
+    "name": "chevron-left",
+    "label_fa": "چپ",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/chevron-left.svg"
+  },
+  {
+    "id": "lucide:chevron-right",
+    "name": "chevron-right",
+    "label_fa": "راست",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/chevron-right.svg"
+  },
+  {
+    "id": "lucide:circle-check",
+    "name": "circle-check",
+    "label_fa": "انجام شد",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/circle-check.svg"
+  },
+  {
+    "id": "lucide:eye",
+    "name": "eye",
+    "label_fa": "نمایش",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/eye.svg"
+  },
+  {
+    "id": "lucide:image",
+    "name": "image",
+    "label_fa": "والپیپر",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/image.svg"
+  },
+  {
+    "id": "lucide:layout-grid",
+    "name": "layout-grid",
+    "label_fa": "دک",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/layout-grid.svg"
+  },
+  {
+    "id": "lucide:maximize-2",
+    "name": "maximize-2",
+    "label_fa": "تمام‌صفحه",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/maximize-2.svg"
+  },
+  {
+    "id": "lucide:moon",
+    "name": "moon",
+    "label_fa": "حالت شب",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/moon.svg"
+  },
+  {
+    "id": "lucide:pencil",
+    "name": "pencil",
+    "label_fa": "ویرایش",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/pencil.svg"
+  },
+  {
+    "id": "lucide:plus",
+    "name": "plus",
+    "label_fa": "افزودن",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/plus.svg"
+  },
+  {
+    "id": "lucide:refresh-cw",
+    "name": "refresh-cw",
+    "label_fa": "بروزرسانی",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/refresh-cw.svg"
+  },
+  {
+    "id": "lucide:rotate-ccw",
+    "name": "rotate-ccw",
+    "label_fa": "بازنشانی",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/rotate-ccw.svg"
+  },
+  {
+    "id": "lucide:settings",
+    "name": "settings",
+    "label_fa": "تنظیمات",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/settings.svg"
+  },
+  {
+    "id": "lucide:sliders-horizontal",
+    "name": "sliders-horizontal",
+    "label_fa": "میکسر / کنترل",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/sliders-horizontal.svg"
+  },
+  {
+    "id": "lucide:sun",
+    "name": "sun",
+    "label_fa": "روشنایی",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/sun.svg"
+  },
+  {
+    "id": "lucide:triangle-alert",
+    "name": "triangle-alert",
+    "label_fa": "هشدار",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/triangle-alert.svg"
+  },
+  {
+    "id": "lucide:x",
+    "name": "x",
+    "label_fa": "بستن / Esc",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/x.svg"
+  },
+  {
+    "id": "brand:blender",
+    "name": "blender",
+    "label_fa": "بلندر",
+    "category": "brand",
+    "kind": "brand",
+    "path": "/assets/icons/brands/blender.svg"
+  },
+  {
+    "id": "brand:discord",
+    "name": "discord",
+    "label_fa": "دیسکورد",
+    "category": "brand",
+    "kind": "brand",
+    "path": "/assets/icons/brands/discord.svg"
+  },
+  {
+    "id": "brand:firefox",
+    "name": "firefox",
+    "label_fa": "فایرفاکس",
+    "category": "brand",
+    "kind": "brand",
+    "path": "/assets/icons/brands/firefox.svg"
+  },
+  {
+    "id": "brand:github",
+    "name": "github",
+    "label_fa": "گیت‌هاب",
+    "category": "brand",
+    "kind": "brand",
+    "path": "/assets/icons/brands/github.svg"
+  },
+  {
+    "id": "brand:googlechrome",
+    "name": "googlechrome",
+    "label_fa": "کروم",
+    "category": "brand",
+    "kind": "brand",
+    "path": "/assets/icons/brands/googlechrome.svg"
+  },
+  {
+    "id": "brand:notion",
+    "name": "notion",
+    "label_fa": "نوشن",
+    "category": "brand",
+    "kind": "brand",
+    "path": "/assets/icons/brands/notion.svg"
+  },
+  {
+    "id": "brand:obsidian",
+    "name": "obsidian",
+    "label_fa": "ابسیدین",
+    "category": "brand",
+    "kind": "brand",
+    "path": "/assets/icons/brands/obsidian.svg"
+  },
+  {
+    "id": "brand:obsstudio",
+    "name": "obsstudio",
+    "label_fa": "OBS Studio",
+    "category": "brand",
+    "kind": "brand",
+    "path": "/assets/icons/brands/obsstudio.svg"
+  },
+  {
+    "id": "brand:python",
+    "name": "python",
+    "label_fa": "پایتون",
+    "category": "brand",
+    "kind": "brand",
+    "path": "/assets/icons/brands/python.svg"
+  },
+  {
+    "id": "brand:spotify",
+    "name": "spotify",
+    "label_fa": "اسپاتیفای",
+    "category": "brand",
+    "kind": "brand",
+    "path": "/assets/icons/brands/spotify.svg"
+  },
+  {
+    "id": "brand:steam",
+    "name": "steam",
+    "label_fa": "استیم",
+    "category": "brand",
+    "kind": "brand",
+    "path": "/assets/icons/brands/steam.svg"
+  },
+  {
+    "id": "brand:telegram",
+    "name": "telegram",
+    "label_fa": "تلگرام",
+    "category": "brand",
+    "kind": "brand",
+    "path": "/assets/icons/brands/telegram.svg"
+  },
+  {
+    "id": "brand:vlcmediaplayer",
+    "name": "vlcmediaplayer",
+    "label_fa": "VLC",
+    "category": "brand",
+    "kind": "brand",
+    "path": "/assets/icons/brands/vlcmediaplayer.svg"
+  },
+  {
+    "id": "brand:youtube",
+    "name": "youtube",
+    "label_fa": "یوتیوب",
+    "category": "brand",
+    "kind": "brand",
+    "path": "/assets/icons/brands/youtube.svg"
+  },
+  {
+    "id": "lucide:audio-waveform",
+    "name": "audio-waveform",
+    "label_fa": "موج صدا",
+    "category": "media",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/audio-waveform.svg"
+  },
+  {
+    "id": "lucide:disc",
+    "name": "disc",
+    "label_fa": "دیسک / وینیل",
+    "category": "media",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/disc.svg"
+  },
+  {
+    "id": "lucide:columns-2",
+    "name": "columns-2",
+    "label_fa": "دو ستونه",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/columns-2.svg"
+  },
+  {
+    "id": "lucide:layout-panel-left",
+    "name": "layout-panel-left",
+    "label_fa": "چیدمان پنل",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/layout-panel-left.svg"
+  },
+  {
+    "id": "lucide:palette",
+    "name": "palette",
+    "label_fa": "تم و رنگ",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/palette.svg"
+  },
+  {
+    "id": "lucide:gauge",
+    "name": "gauge",
+    "label_fa": "گیج / سرعت",
+    "category": "system",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/gauge.svg"
+  },
+  {
+    "id": "lucide:pin",
+    "name": "pin",
+    "label_fa": "پین تب",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/pin.svg"
+  },
+  {
+    "id": "lucide:type",
+    "name": "type",
+    "label_fa": "فونت",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/type.svg"
+  },
+  {
+    "id": "lucide:eye-off",
+    "name": "eye-off",
+    "label_fa": "مخفی / حریم",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/eye-off.svg"
+  },
+  {
+    "id": "lucide:volume-1",
+    "name": "volume-1",
+    "label_fa": "صدای کم",
+    "category": "media",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/volume-1.svg"
+  },
+  {
+    "id": "lucide:split-square-horizontal",
+    "name": "split-square-horizontal",
+    "label_fa": "تقسیم افقی",
+    "category": "ui",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/split-square-horizontal.svg"
+  },
+  {
+    "id": "lucide:cloud-sun",
+    "name": "cloud-sun",
+    "label_fa": "آب‌وهوا",
+    "category": "system",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/cloud-sun.svg"
+  },
+  {
+    "id": "lucide:git-branch",
+    "name": "git-branch",
+    "label_fa": "شاخه گیت",
+    "category": "dev",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/git-branch.svg"
+  },
+  {
+    "id": "lucide:sun-medium",
+    "name": "sun-medium",
+    "label_fa": "روشنایی",
+    "category": "system",
+    "kind": "lucide",
+    "path": "/assets/icons/lucide/sun-medium.svg"
+  }
+]
